@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a2c"/><stop offset="1" stop-color="#3f7fa6"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".38" r=".45"><stop offset="0" stop-color="#cfefff" stop-opacity=".55"/><stop offset="1" stop-color="#cfefff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#f)"/>
+  <circle cx="300" cy="290" r="300" fill="url(#g)"/>
+  <g fill="none" stroke="#e6f7ff" stroke-linecap="round" opacity=".6">
+    <path d="M60 220c80-40 160 10 120 60s-90 0-50-30" stroke-width="4"/>
+    <path d="M430 160c90-30 140 50 80 80s-70-30-30-40" stroke-width="3"/>
+    <path d="M470 420c60 10 90 70 30 90" stroke-width="3"/>
+  </g>
+  <path d="M430 80 L445 70 L452 90 L300 740 L288 738 Z" fill="#c9d6de" opacity=".85"/>
+  <path d="M120 750c10-150 90-215 180-215s170 65 180 215z" fill="#14202c"/>
+  <path d="M245 470h110l-10 80h-90z" fill="#1d2b38"/>
+  <ellipse cx="300" cy="370" rx="88" ry="110" fill="#1d2b38"/>
+  <path d="M210 350c-10-90 40-140 95-140 60 0 105 50 92 140-15-50-45-70-75-80-20 30-70 50-112 80z" fill="#0a0f15"/>
+  <path d="M252 330c20-30 40-45 60-50" stroke="#0a0f15" stroke-width="10" stroke-linecap="round"/>
+  <text x="300" y="715" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#e6f7ff" letter-spacing="6">KALADIN</text>
+</svg>

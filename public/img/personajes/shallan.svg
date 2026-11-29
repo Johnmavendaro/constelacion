@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1830"/><stop offset="1" stop-color="#8e5a7a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".4" r=".5"><stop offset="0" stop-color="#fff2d8" stop-opacity=".45"/><stop offset="1" stop-color="#fff2d8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#f)"/>
+  <circle cx="300" cy="300" r="300" fill="url(#g)"/>
+  <g stroke="#f6e6c8" stroke-width="2" fill="none" opacity=".45">
+    <path d="M40 120h140v180H40z"/><path d="M55 260c30-60 60-40 80-90s30-20 35 10"/>
+    <path d="M430 470h130v170H430z"/><circle cx="495" cy="540" r="40"/><path d="M455 600l80-110"/>
+  </g>
+  <path d="M110 750c15-150 95-210 190-210s175 60 190 210z" fill="#2d3f63"/>
+  <path d="M250 470h100l-8 80h-84z" fill="#e7c9b0"/>
+  <path d="M195 400c-30-140 30-210 105-210s140 70 105 210c25 80 10 170-20 220-5-90-20-150-40-180l-90-10c-20 40-35 100-40 190-30-60-40-140-20-220z" fill="#c2452a"/>
+  <ellipse cx="300" cy="370" rx="80" ry="102" fill="#e7c9b0"/>
+  <path d="M220 340c10-90 70-120 120-110 40 10 65 50 60 100-30-40-80-60-180 10z" fill="#c2452a"/>
+  <g fill="#b56f52" opacity=".55"><circle cx="262" cy="400" r="3"/><circle cx="275" cy="408" r="2.5"/><circle cx="330" cy="404" r="3"/><circle cx="342" cy="398" r="2.5"/></g>
+  <path d="M175 640l120-40" stroke="#f6e6c8" stroke-width="8" stroke-linecap="round"/>
+  <text x="300" y="715" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#fff2d8" letter-spacing="6">SHALLAN</text>
+</svg>
